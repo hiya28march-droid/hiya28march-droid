@@ -38,7 +38,7 @@ I believe in learning by building, asking too many questions and getting a littl
 - 📸 Outside code: nature, photography, music and collecting random ideas.
 - ✨ Motto: figure it out, build it, make it better.
 
-### `02` — currently exploring
+### `02`  currently exploring
 
 Things occupying my tabs lately:
 
@@ -49,25 +49,25 @@ Things occupying my tabs lately:
 
 ### `03`  the toolkit
 
-**⌘ Languages**
+## **⌘ Languages**
 
 ![C++](https://img.shields.io/badge/C++-181818?style=for-the-badge&logo=cplusplus&logoColor=00599C)
 ![Python](https://img.shields.io/badge/Python-181818?style=for-the-badge&logo=python&logoColor=3776AB)
 ![JavaScript](https://img.shields.io/badge/JavaScript-181818?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![Java](https://img.shields.io/badge/Java-181818?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
 
-**◈ Frontend**
+## **◈ Frontend**
 
 ![React](https://img.shields.io/badge/React-181818?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-181818?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF)
 
-**⌘ Backend & APIs**
+## **⌘ Backend & APIs**
 
 ![Node.js](https://img.shields.io/badge/Node.js-181818?style=for-the-badge&logo=nodedotjs&logoColor=339933)
 ![Express.js](https://img.shields.io/badge/Express.js-181818?style=for-the-badge&logo=express&logoColor=FFFFFF)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-181818?style=for-the-badge&logo=fastapi&logoColor=FFFFFF)
 
-**◉ Databases**
+## **◉ Databases**
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-181818?style=for-the-badge&logo=mongodb&logoColor=47A248)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-181818?style=for-the-badge&logo=postgresql&logoColor=4169E1)
@@ -75,18 +75,18 @@ Things occupying my tabs lately:
 ![Mongoose](https://img.shields.io/badge/Mongoose-181818?style=for-the-badge&logo=mongoose&logoColor=880000)
 ![Firebase](https://img.shields.io/badge/Firebase-181818?style=for-the-badge&logo=firebase&logoColor=FFCA28)
 
-**✳ App Development**
+## **✳ App Development**
 
 ![Flutter](https://img.shields.io/badge/Flutter-181818?style=for-the-badge&logo=flutter&logoColor=54C5F8)
 ![Dart](https://img.shields.io/badge/Dart-181818?style=for-the-badge&logo=dart&logoColor=0175C2)
 
-**⚙ Tools & Platforms**
+## **⚙ Tools & Platforms**
 
 ![Git](https://img.shields.io/badge/Git-181818?style=for-the-badge&logo=git&logoColor=F05032)
 ![GitHub](https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=FFFFFF)
 ![VS Code](https://img.shields.io/badge/VS_Code-181818?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
 
-**⌁ Core Concepts**
+## **⌁ Core Concepts**
 
 `Data Structures & Algorithms` · `Object-Oriented Programming` · `REST Architecture` · `CRUD Operations` · `Database Management`
 
