@@ -86,7 +86,7 @@ Things occupying my tabs lately:
 
 ### `05` — beyond the terminal
 
-A little nature photography, a good playlist, coffee, and an endless collection of ideas.
+A good playlist, coffee, and an endless collection of ideas.
 
 Not everything has to be a project. Some things are just worth exploring.
 
