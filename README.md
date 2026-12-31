@@ -30,7 +30,7 @@ I believe in learning by building, asking too many questions and getting a littl
 
 ---
 
-### `01` — a little about me
+### `01`  a little about me
 
 - 🎓 Computer Science student at Thapar Institute of Engineering & Technology.
 - 🧩 Interested in backend development, problem solving and building useful products.
@@ -47,7 +47,7 @@ Things occupying my tabs lately:
 - Strengthening DSA and problem-solving skills.
 - Exploring how technology can solve real-world problems.
 
-### `03` — the toolkit
+### `03`  the toolkit
 
 **⌘ Languages**
 
@@ -92,7 +92,7 @@ Things occupying my tabs lately:
 
 ---
 
-### `04` — things i've made
+### `04`  things i've made
 
 | Project | A little about it |
 |---|---|
@@ -104,7 +104,7 @@ Things occupying my tabs lately:
 
 ---
 
-### `05` — beyond the terminal
+### `05`  beyond the terminal
 
 A good playlist, coffee, and an endless collection of ideas.
 
