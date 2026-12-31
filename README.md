@@ -12,6 +12,24 @@ Currently somewhere between solving problems, building backend systems, experime
 I believe in learning by building, asking too many questions and getting a little better with every project.
 
 ---
+---
+
+<p align="center">
+  <a href="https://github.com/hiya28march-droid">
+    <img src="https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/hiyakas_028/">
+    <img src="https://img.shields.io/badge/LeetCode-181818?style=for-the-badge&logo=leetcode&logoColor=FFA116" />
+  </a>
+  <a href="https://www.linkedin.com/in/hiya-kasturia-5a08b235a/">
+    <img src="https://img.shields.io/badge/LinkedIn-181818?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
+  </a>
+  <a href="mailto:hiya28march@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-181818?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+  </a>
+</p>
+
+---
 
 ### `01` — a little about me
 
