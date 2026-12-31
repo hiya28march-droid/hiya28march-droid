@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./assets/bear-intro.gif" width="180" />
+</p>
 # hey, i'm hiya! ✷
 
 *curious mind. creative ideas. things in progress.*
