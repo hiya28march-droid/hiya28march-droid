@@ -12,7 +12,6 @@ Currently somewhere between solving problems, building backend systems, experime
 I believe in learning by building, asking too many questions and getting a little better with every project.
 
 ---
----
 
 <p align="center">
   <a href="https://github.com/hiya28march-droid">
