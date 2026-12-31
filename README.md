@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/bear-intro.gif" width="180" />
+  <img src="./assets/bear-intro.gif" width="300" />
 </p>
 # hey, i'm hiya! ✷
 
