@@ -83,7 +83,7 @@ Things occupying my tabs lately:
 | **Notes API** | REST API with CRUD operations for managing notes. |
 | **CLI Task Manager** | JavaScript-based command-line task management tool. |
 | **Expense Tracker API** | Backend application using Node.js, Express and MongoDB. *(In progress)* |
-| **Neel Netra** | SIH project — Flutter frontend for an oil spill anomaly detection system. |
+| **Neer Netra** | SIH project — Flutter frontend for an oil spill anomaly detection system. |
 
 ---
 
